@@ -64,7 +64,7 @@ This ensures a smooth transition from flight coordinates back to a fixed mechani
 | Sl.No | Question | Answer | Function | Objective | Constraint |
 |-------|----------|--------|----------|-----------|------------|
 | 1 | Should the machine be automatic? | Fully automatic patrol and docking except mission data upload | Yes |  |  |
-| 2 | What is the decided budget? | Engineered within ₹10,000 prototype limit |  |  | Yes |
+| 2 | What is the decided budget? | Engineered within ₹25,000 |  |  | Yes |
 | 3 | Is there a status indicator? | No — Blackout Mode for tactical stealth |  | Yes |  |
 | 4 | What power source is used? | 12V LiFePO4 / Solar Hybrid |  |  | Yes |
 | 5 | What is the target weight? | Under 5 kg for rucksack portability |  | Yes |  |
