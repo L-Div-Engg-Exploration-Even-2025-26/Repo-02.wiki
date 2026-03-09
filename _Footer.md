@@ -2,7 +2,6 @@
 ## Project Documentation
 
 ---
--[[[Pertinent Information about Army Autonomous Surveillance & Utility Bot]]
 
 ## 0.1 Project Overview & Motion Control
 
