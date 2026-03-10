@@ -1,5 +1,3 @@
-# Team Information
-
 | Sr No | Name | SRN | Roll No |
 |------|------|-----|---------|
 | 1 | Manju Teli | 01FE25BCV063 | 62 |
