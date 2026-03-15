@@ -1,4 +1,5 @@
 ## GATHERING PERTINENT INFORMATION
+
 **1. Information Sources Searched**
 
 To understand the design and development of the AeroRover hybrid surveillance system, multiple information sources were studied. These include:
@@ -54,6 +55,8 @@ ESP32 based IoT robotics systems
 Ultrasonic sensor obstacle detection robots
 
 These projects provided insights into mechanical design, control algorithms, and sensor integration.
+
+
 
 ## 4. Components and Sub-components Required
 
