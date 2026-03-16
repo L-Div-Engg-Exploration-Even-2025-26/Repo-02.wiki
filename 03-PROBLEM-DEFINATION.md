@@ -30,8 +30,8 @@ The proposed **Army Surveillance and Utility Bot (Aero Rover)** aims to combine 
 
 ### Identified System Requirements
 
-| Sl. No | Requirement | Description |
-|------|-------------|-------------|
+| Sl. No | Requirement |
+|------|-------------|
 | 1 | Autonomous Operation | The robot should operate automatically with minimal human intervention. |
 | 2 | Ground Mobility | The system should move smoothly across uneven terrain using wheels and motors. |
 | 3 | Aerial Surveillance | The integrated drone should provide aerial monitoring of surrounding areas. |
@@ -49,8 +49,8 @@ The client for the proposed **Army Surveillance and Utility Bot (Aero Rover)** i
 
 The following objectives were identified after analyzing the needs of military surveillance systems.
 
-| Sl. No | Client Objective | Description |
-|------|-----------------|-------------|
+| Sl. No | Client Objective |
+|------|-----------------|
 | 1 | Improve Surveillance Capability |
 | 2 | Reduce Risk to Soldiers |
 | 3 | Provide Real-time Video Monitoring |
@@ -67,8 +67,8 @@ Design and develop an **Army Surveillance and Utility Robot** capable of perform
 
 While designing the **Army Surveillance and Utility Bot (AeroRover)**, several limitations and constraints must be considered. These constraints affect the design, performance, and feasibility of the system. Identifying these constraints helps ensure that the final solution is practical, reliable, and achievable within the available resources.
 
-| Sl. No | Constraint | Description |
-|------|-------------|-------------|
+| Sl. No | Constraint | 
+|------|-------------|
 | 1 | Budget |
 | 2 | Power Availability |
 | 3 | Weight Limit |
@@ -87,8 +87,8 @@ Design and develop a **cost-effective hybrid surveillance robot** that integrate
 
 After defining the problem, objectives, and constraints, the next step is to identify the major functions that the **Army Surveillance and Utility Bot (Aero Rover)** must perform. These functions describe how the system will operate and how each subsystem contributes to the overall mission of surveillance and security monitoring.
 
-| Sl. No | Function | Description |
-|------|-----------|-------------|
+| Sl. No | Function |
+|------|-----------|
 | 1 | Ground Mobility |
 | 2 | Obstacle Detection |
 | 3 | Motion Detection |
