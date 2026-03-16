@@ -1,4 +1,6 @@
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; line-height:1.6;">
+[ED Worksheet](https://docs.google.com/spreadsheets/d/1iV53MUfzDUkbBmr2MroYgfllnnOjXaYl/edit?usp=drive_link&ouid=115435965445104098124&rtpof=true&sd=true)
+
+---
 
 # 0.1 Pertinent Information about Army Autonomous Surveillance & Utility Bot
 
@@ -12,7 +14,7 @@ The system utilizes a **hybrid motion control architecture** designed to navigat
 
 The **4WD ground platform** operates on a **Cartesian plane (X, Y)** using **differential drive logic**.
 
-**Key Characteristics**
+#### Key Characteristics
 
 - Powered by **high-torque DC motors**
 - Supports **reliable straight-line patrol**
@@ -41,7 +43,7 @@ These mechanisms allow the drone to perform **stable autonomous flight and contr
 
 The **recovery and docking phase** combines sensor assistance and mechanical alignment to ensure safe landing and attachment.
 
-**Docking System Components**
+#### Docking System Components
 
 - **IR-based homing assistance**
 - **Mechanical V-guides**
@@ -75,5 +77,3 @@ This ensures a **smooth transition from flight coordinates back to a fixed mecha
 | 4 | **LVD Module** | Low Voltage Disconnect system to prevent battery over-discharge below 10.5V | https://en.wikipedia.org/wiki/Battery_management_system |
 | 5 | **ArUco Markers** | Binary markers for drone visual precision landing alignment | https://docs.opencv.org/4.x/d5/dae/tutorial_aruco_detection.html |
 | 6 | **PIR Sensor** | Passive Infrared sensor used for motion-based wake-up triggering | https://en.wikipedia.org/wiki/Passive_infrared_sensor |
-
-</div>
