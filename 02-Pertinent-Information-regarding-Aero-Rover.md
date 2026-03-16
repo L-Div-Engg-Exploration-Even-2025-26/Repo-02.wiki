@@ -1,6 +1,5 @@
 # GATHERING PERTINENT INFORMATION
-
-## 1. Information Sources Searched
+ 1. Information Sources Searched
 
 To understand the design and development of the **AeroRover Hybrid Surveillance System**, multiple information sources were studied. These include:
 
