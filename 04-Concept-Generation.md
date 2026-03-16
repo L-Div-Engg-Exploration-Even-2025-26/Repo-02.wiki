@@ -9,7 +9,7 @@ To better understand the system requirements, the functions are viewed from two 
 
 ---
 
-### User Perspective Functions
+User Perspective Functions
 
 | Sl. No | Main Function |
 |------|---------------|
@@ -21,7 +21,7 @@ To better understand the system requirements, the functions are viewed from two 
 
 ---
 
-### Designer Perspective Functions
+Designer Perspective Functions
 
 | Sl. No | Main Function |
 |------|---------------|
