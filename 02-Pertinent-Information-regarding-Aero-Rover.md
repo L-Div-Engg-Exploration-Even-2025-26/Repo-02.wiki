@@ -15,11 +15,11 @@ These sources helped in understanding the **working principles, components, cont
 
 ---
 
-# EXISTING SOLUTIONS TO THE PROBLEM
+ EXISTING SOLUTIONS TO THE PROBLEM
 
 Several existing technologies address **surveillance and exploration requirements**.
 
-## 1. Ground Surveillance Robots
+ 1. Ground Surveillance Robots
 
 Ground robots move on **wheels or tracks** and carry **sensors and cameras** to monitor an area.  
 They are commonly used for:
@@ -28,7 +28,7 @@ They are commonly used for:
 - Military surveillance
 - Disaster rescue operations
 
-## 2. Aerial Surveillance Drones
+ 2. Aerial Surveillance Drones
 
 Drones equipped with cameras are widely used for:
 
@@ -37,7 +37,7 @@ Drones equipped with cameras are widely used for:
 - Agricultural monitoring
 - Disaster inspection
 
-## 3. Hybrid Robot–Drone Systems
+3. Hybrid Robot–Drone Systems
 
 Some advanced systems combine **ground robots and drones**, where the **drone launches from the rover** to explore difficult terrains or inaccessible areas.
 
@@ -45,7 +45,7 @@ These systems inspired the development of **AeroRover**, which integrates both *
 
 ---
 
-# DIY PROJECTS AND WEB REFERENCES
+ DIY PROJECTS AND WEB REFERENCES
 
 Several **DIY and open-source robotics projects** were studied. These include projects on:
 
@@ -59,7 +59,7 @@ These projects provided insights into **mechanical design, control algorithms, a
 
 ---
 
-## COMPONENT REFERENCES
+COMPONENT REFERENCES
 
 | Sl.No | Component | Description | Reference |
 |------|-----------|-------------|-----------|
@@ -75,7 +75,7 @@ These projects provided insights into **mechanical design, control algorithms, a
 
 ---
 
-# DIRECT SOLUTIONS RELATED TO THE NEED STATEMENT
+DIRECT SOLUTIONS RELATED TO THE NEED STATEMENT
 
 Direct solutions available in the market include:
 
@@ -94,7 +94,7 @@ The **AeroRover system** aims to solve this limitation by integrating:
 
 ---
 
-# OBSERVATIONS FROM MARKET AND LOCAL ENVIRONMENT
+ OBSERVATIONS FROM MARKET AND LOCAL ENVIRONMENT
 
 The following observations were made during information gathering:
 
@@ -106,11 +106,11 @@ The following observations were made during information gathering:
 
 ---
 
-# COST ESTIMATION FOR EXISTING SOLUTIONS
+ COST ESTIMATION FOR EXISTING SOLUTIONS
 
 Existing commercial systems combining **drones and robots** are expensive due to advanced hardware and proprietary software.
 
-### Typical Cost Range
+Typical Cost Range
 
 | System | Cost Range |
 |------|-----------|
@@ -121,7 +121,7 @@ The proposed **AeroRover prototype** aims to reduce cost by using **open-source 
 
 ---
 
-# BASIC COMPONENTS OF AEROROVER
+##  BASIC COMPONENTS OF AEROROVER
 
 The **AeroRover system** is a hybrid robotic platform that integrates a **ground rover with an aerial drone system**.
 
