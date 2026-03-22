@@ -40,7 +40,7 @@ To better understand the system requirements, the functions are viewed from two 
 
 ## 4.1 Function Tree
 
-<img width="2816" height="1536" alt="Gemini_Generated_Image_nnyq5cnnyq5cnnyq" src="https://github.com/user-attachments/assets/ce11f481-c458-4f61-bbf0-a6112fee28f8" />
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/c7d36851-eef1-4b83-b808-1fb5941ac3d6" />
 
 ---
 
