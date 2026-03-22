@@ -38,61 +38,19 @@ To better understand the system requirements, the functions are viewed from two 
 
 ---
 
-## Block Diagram – Army Surveillance & Utility Bot (Aero Rover)
+## 4.1 Function Tree
 
-```mermaid
-graph TD
-
-A[Main Function: Autonomous Surveillance & Utility Operations]
-
-A --> B[Drone Subsystem]
-A --> C[Surveillance Subsystem]
-A --> D[Mobility Subsystem]
-A --> E[Sensing Subsystem]
-A --> F[Communication Subsystem]
-A --> G[Navigation Subsystem]
-A --> H[Control System]
-A --> I[Power Subsystem]
-A --> J[Structural System]
-
-B --> B1[Drone Deployment & Docking]
-
-C --> C1[Video Capture]
-C --> C2[Night Vision]
-C --> C3[Thermal Detection]
-C --> C4[Camera Rotation]
-
-D --> D1[Terrain Movement]
-D --> D2[Obstacle Avoidance]
-
-E --> E1[Motion Detection]
-E --> E2[Obstacle Sensors]
-E --> E3[Environmental Sensors]
-
-F --> F1[Video Transmission]
-F --> F2[RF Communication]
-F --> F3[Alert System]
-
-G --> G1[GPS Tracking]
-G --> G2[Auto Return]
-
-H --> H1[Processing Unit]
-H --> H2[User Control]
-
-I --> I1[Battery]
-I --> I2[Power Management]
-
-J --> J1[Chassis & Body]
+<img width="2816" height="1536" alt="Gemini_Generated_Image_nnyq5cnnyq5cnnyq" src="https://github.com/user-attachments/assets/ce11f481-c458-4f61-bbf0-a6112fee28f8" />
 
 ---
 
-## 4.1 Morphological Chart
+## 4.2 Morphological Chart
 
 The morphological chart is used to generate multiple design solutions by listing different possible methods to perform each function of the system.
 
 ---
 
-## 4.2 Concept Generation
+## 4.3 Concept Generation
 
 ### Concept 1
 ![1](https://github.com/user-attachments/assets/59238e0c-8790-4f1a-9137-e586e9cf71ee)
