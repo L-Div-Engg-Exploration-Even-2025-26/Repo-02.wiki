@@ -38,72 +38,51 @@ To better understand the system requirements, the functions are viewed from two 
 
 ---
 
-## Function Tree – Army Surveillance & Utility Bot (Aero Rover)
+## Block Diagram – Army Surveillance & Utility Bot (Aero Rover)
 
-**MAIN FUNCTION:**  
-Perform Autonomous Surveillance & Utility Operations
-│
-├── 1. Deploy Drone
-│ ├── Enable drone launch from ground bot
-│ └── Secure docking and storage mechanism
-│
-├── 2. Perform Surveillance
-│ ├── Capture visual data
-│ │ ├── Real-time video streaming
-│ │ └── Data recording & storage
-│ ├── Enable night vision
-│ │ └── NoIR camera with IR LEDs
-│ ├── Detect heat signatures
-│ │ └── Thermal camera
-│ └── Provide camera mobility
-│ └── 360° rotating camera system
-│
-├── 3. Enable Mobility
-│ ├── Traverse different terrains
-│ │ └── Tracked / all-terrain wheels
-│ └── Avoid obstacles
-│ └── Autonomous obstacle avoidance algorithm
-│
-├── 4. Detect Environment & Threats
-│ ├── Detect motion
-│ │ └── PIR sensors
-│ ├── Detect obstacles
-│ │ └── Ultrasonic sensors
-│ └── Monitor environment
-│ └── Temperature & gas sensors
-│
-├── 5. Communicate Information
-│ ├── Transmit video data
-│ │ └── Wireless transmission module
-│ ├── Enable long-range communication
-│ │ └── RF communication system
-│ └── Send alerts & notifications
-│ └── Threat alert system
-│
-├── 6. Navigate & Track Location
-│ ├── Track position
-│ │ └── GPS module
-│ └── Return to base
-│ └── Auto return (low battery)
-│
-├── 7. Control System Operations
-│ ├── Process data
-│ │ └── Microcontroller (Arduino/Raspberry Pi)
-│ └── Enable user control
-│ └── Remote control interface
-│
-├── 8. Manage Power
-│ ├── Supply power
-│ │ └── Rechargeable battery
-│ └── Regulate power usage
-│ └── Power management system
-│
-├── 9. Provide Structural Support
-│ └── Protect internal components
-│ └── Aluminium chassis & body
-│
-└── 10. Ensure Continuous Operation
-└── Enable 24/7 surveillance capability
+```mermaid
+graph TD
+
+A[Main Function: Autonomous Surveillance & Utility Operations]
+
+A --> B[Drone Subsystem]
+A --> C[Surveillance Subsystem]
+A --> D[Mobility Subsystem]
+A --> E[Sensing Subsystem]
+A --> F[Communication Subsystem]
+A --> G[Navigation Subsystem]
+A --> H[Control System]
+A --> I[Power Subsystem]
+A --> J[Structural System]
+
+B --> B1[Drone Deployment & Docking]
+
+C --> C1[Video Capture]
+C --> C2[Night Vision]
+C --> C3[Thermal Detection]
+C --> C4[Camera Rotation]
+
+D --> D1[Terrain Movement]
+D --> D2[Obstacle Avoidance]
+
+E --> E1[Motion Detection]
+E --> E2[Obstacle Sensors]
+E --> E3[Environmental Sensors]
+
+F --> F1[Video Transmission]
+F --> F2[RF Communication]
+F --> F3[Alert System]
+
+G --> G1[GPS Tracking]
+G --> G2[Auto Return]
+
+H --> H1[Processing Unit]
+H --> H2[User Control]
+
+I --> I1[Battery]
+I --> I2[Power Management]
+
+J --> J1[Chassis & Body]
 
 ---
 
