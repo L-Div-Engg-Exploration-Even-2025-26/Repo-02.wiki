@@ -44,18 +44,9 @@ Thus, Concept 5 provides the best balance of **performance, reliability, and sys
 
 The selected design is **Concept 5 – Hybrid AeroRover System**.
 
+![5 0](https://github.com/user-attachments/assets/8935308f-444f-482f-ae77-666e87a504ce)
+
 This design integrates a **ground rover with an aerial drone deployment system**, enabling both ground and aerial surveillance. The system uses sensors for obstacle detection and motion detection while transmitting real-time surveillance data through wireless communication.
-
-Key features of the selected design include:
-
-- Rover mobility using **DC geared motors and wheels**
-- **Ultrasonic sensors** for obstacle detection
-- **PIR sensors** for motion detection
-- **Raspberry Pi Camera Module 3 NoIR** for surveillance
-- **ESP32 and Raspberry Pi** for system control and processing
-- **Electromagnet-based drone docking system**
-- **WiFi communication for real-time monitoring**
-- **12V SLA battery power supply**
 
 ---
 
@@ -99,13 +90,13 @@ The AeroRover system is divided into the following subsystems.
 
 ### 5.6 Interaction Between Subsystems
 
-Each subsystem interacts with others to ensure smooth operation of the robot.
-
-- The **power subsystem** supplies electrical energy to all components.
-- The **processing subsystem (ESP32 & Raspberry Pi)** acts as the central controller.
-- The **sensing subsystem** collects environmental data and sends it to the controller.
-- The **mobility subsystem** receives commands from the controller to move the rover.
-- The **communication subsystem** transmits data and video to the monitoring system.
-- The **drone subsystem** deploys the drone when suspicious activity is detected.
+| Subsystem | Interaction / Role |
+|----------|------------------|
+| Power Subsystem | Supplies electrical energy to all components of the system. |
+| Processing Subsystem (ESP32 & Raspberry Pi) | Acts as the central controller, coordinating all subsystem operations. |
+| Sensing Subsystem | Collects environmental data and sends it to the processing unit. |
+| Mobility Subsystem | Receives commands from the controller to control rover movement. |
+| Communication Subsystem | Transmits data and video to the external monitoring system. |
+| Drone Subsystem | Deploys the drone when suspicious activity is detected. |
 
 These interactions allow the system to perform **autonomous surveillance and aerial monitoring operations efficiently**.
