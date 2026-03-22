@@ -26,15 +26,15 @@ Result
 Concept 5 achieves the highest score in the Pugh chart and therefore is selected as the final design. The integrated system combines ground mobility with aerial surveillance capability, improving detection accuracy, terrain adaptability, and overall surveillance performance.
 
 
-###  5.1 Justifications for Score Given
+### 5.1 Justifications for Score Given
 
-The evaluation scores were assigned based on the ability of each concept to meet the system requirements.
-
-- **Concept 1** serves as the baseline system with basic ground surveillance capability.
-- **Concept 2** improves monitoring with AI-based detection but increases complexity.
-- **Concept 3** introduces drone deployment, improving aerial monitoring capability.
-- **Concept 4** enhances sensing capability but does not significantly improve surveillance coverage.
-- **Concept 5** combines **ground mobility, obstacle detection, motion detection, and aerial surveillance**, making it the most effective solution.
+| Concept   | Description | Justification |
+|----------|------------|--------------|
+| Concept 1 | Baseline system | Serves as the baseline with basic ground surveillance capability. |
+| Concept 2 | AI-based monitoring | Improves monitoring with AI-based detection but increases system complexity. |
+| Concept 3 | Drone integration | Introduces drone deployment, improving aerial surveillance capability. |
+| Concept 4 | Enhanced sensing | Enhances sensing capability but does not significantly improve surveillance coverage. |
+| Concept 5 | Integrated hybrid system | Combines ground mobility, obstacle detection, motion detection, and aerial surveillance, making it the most effective solution. Provides the best balance of performance, reliability, and system capability. |
 
 Thus, Concept 5 provides the best balance of **performance, reliability, and system capability**.
 
