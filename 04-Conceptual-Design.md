@@ -46,8 +46,6 @@ To better understand the system requirements, the functions are viewed from two 
 
 ## 4.3 Morphological Chart
 
-# 4.3 Morphological Chart – Army Surveillance & Utility Bot
-
 | **Subfunctions**                      | **Concept 1**<br>Wheeled Rover | **Concept 2**<br>Tracked Rover | **Concept 3**<br>Thermal + Solar | **Concept 4**<br>Hexapod Robot | **Concept 5**<br>Bot + Drone |
 |--------------------------------------|--------------------------------|--------------------------------|----------------------------------|--------------------------------|------------------------------|
 | **Surveillance / Image Capture**     | HD Camera                      | Night Vision Camera            | Thermal Camera                   | AI Vision Camera               | Dual Camera (Bot + Drone)    |
