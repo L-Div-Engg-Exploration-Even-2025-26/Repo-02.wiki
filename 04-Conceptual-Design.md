@@ -1,4 +1,4 @@
-## 4.0 Establishing Functions
+## 4.1 Establishing Functions
 
 In the concept generation stage, the first step is to identify the main functions that the system must perform. These functions describe how the **Army Surveillance and Utility Bot (AeroRover)** will operate and what capabilities are required to achieve its objectives.
 
@@ -9,7 +9,7 @@ To better understand the system requirements, the functions are viewed from two 
 
 ---
 
-### 4.0.1 User Perspective Functions
+ 4.0.1 User Perspective Functions
 
 | Sl. No | Main Function |
 |--------|--------------|
@@ -21,7 +21,7 @@ To better understand the system requirements, the functions are viewed from two 
 
 ---
 
-### 4.0.2 Designer Perspective Functions
+4.0.2 Designer Perspective Functions
 
 | Sl. No | Main Function |
 |--------|--------------|
@@ -38,19 +38,19 @@ To better understand the system requirements, the functions are viewed from two 
 
 ---
 
-## 4.1 Function Tree
+## 4.2 Function Tree
 
 <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/c7d36851-eef1-4b83-b808-1fb5941ac3d6" />
 
 ---
 
-## 4.2 Morphological Chart
+## 4.3 Morphological Chart
 
 The morphological chart is used to generate multiple design solutions by listing different possible methods to perform each function of the system.
 
 ---
 
-## 4.3 Concept Generation
+## 4.4 Concept Generation
 
 ### Concept 1
 ![1](https://github.com/user-attachments/assets/59238e0c-8790-4f1a-9137-e586e9cf71ee)
