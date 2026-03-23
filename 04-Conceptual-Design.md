@@ -46,7 +46,17 @@ To better understand the system requirements, the functions are viewed from two 
 
 ## 4.3 Morphological Chart
 
-The morphological chart is used to generate multiple design solutions by listing different possible methods to perform each function of the system.
+# 4.3 Morphological Chart – Army Surveillance & Utility Bot
+
+| **Subfunctions**                      | **Concept 1**<br>Wheeled Rover | **Concept 2**<br>Tracked Rover | **Concept 3**<br>Thermal + Solar | **Concept 4**<br>Hexapod Robot | **Concept 5**<br>Bot + Drone |
+|--------------------------------------|--------------------------------|--------------------------------|----------------------------------|--------------------------------|------------------------------|
+| **Surveillance / Image Capture**     | HD Camera                      | Night Vision Camera            | Thermal Camera                   | AI Vision Camera               | Dual Camera (Bot + Drone)    |
+| **Mobility System**                  | Wheeled Drive                  | Tracked Drive                  | 4-Wheel + Solar Assist           | Legged Mechanism               | Wheels + Drone               |
+| **Communication System**             | RF Communication               | WiFi Module                    | Long Range RF                    | Bluetooth + WiFi               | RF + Live Feed               |
+| **Obstacle Detection**               | Ultrasonic Sensor              | Ultrasonic + IR                | Thermal + Ultrasonic             | LiDAR                          | Ultrasonic + GPS             |
+| **Power Supply**                     | Battery                        | Battery                        | Battery + Solar Panel            | Battery                        | Dual Battery System          |
+| **Control System**                   | Arduino Control                | Raspberry Pi                   | Autonomous Control               | AI Controller                  | Hybrid Control               |
+| **Payload Handling / Utility System**| Robotic Arm                    | Gripper Mechanism              | Advanced Gripper                 | Adaptive Gripper               | Drone + Cargo System         |
 
 ---
 
