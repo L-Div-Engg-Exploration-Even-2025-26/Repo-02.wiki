@@ -85,16 +85,3 @@ Functions of the system are grouped into clusters based on their operational rol
 
 ### 5.6 Interaction Between Subsystems
 
-<html>
-<body>
-<!--StartFragment--><h2 data-section-id="1358b2d" data-start="154" data-end="200"><span role="text">🔹 <strong data-start="160" data-end="200">Subsystem 1: Drone Deployment System</strong></span></h2>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Type | Subsystem 2 (Surveillance System) | Subsystem 3 (Detection System)
--- | -- | --
-Spatial | Camera mounted on robot body near drone area | Sensors placed around docking & launch zone
-Data | Sends visual data for monitoring drone launch | Sends trigger signal for drone deployment
-Material | Camera frame integrated with robot chassis | Sensor mounts connected to robot structure
-
-</div></div><!--EndFragment-->
-</body>
-</html>
