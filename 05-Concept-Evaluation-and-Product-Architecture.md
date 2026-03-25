@@ -91,7 +91,7 @@ Functions of the system are grouped into clusters based on their operational rol
 |---------------------|--------------------------|----------------------------------|
 | Spatial             | Yes                      | Yes                              |
 | Data                | Yes                      | Yes                              |
-| Material            | Yes                      | Yes                              |
+| Material            | No                       | No                               |
 
 ---
 
@@ -101,7 +101,7 @@ Functions of the system are grouped into clusters based on their operational rol
 |---------------------|---------------------|----------------------------------|
 | Spatial             | Yes                 | Yes                              |
 | Data                | Yes                 | Yes                              |
-| Material            | Yes                 | Yes                              |
+| Material            | No                  | No                               |
 
 ---
 
@@ -111,4 +111,4 @@ Functions of the system are grouped into clusters based on their operational rol
 |---------------------|---------------------|--------------------------|
 | Spatial             | Yes                 | Yes                      |
 | Data                | Yes                 | Yes                      |
-| Material            | Yes                 | Yes                      |
+| Material            | No                  | No                       |
