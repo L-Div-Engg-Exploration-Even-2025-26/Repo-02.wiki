@@ -89,7 +89,7 @@ Functions of the system are grouped into clusters based on their operational rol
 
 | **Interaction Type** | **Perform Surveillance** | **Detect Environment & Threats** |
 |---------------------|--------------------------|----------------------------------|
-| Spatial             | Yes                      | Yes                              |
+| Spatial             | NO                       | NO                               |
 | Data                | Yes                      | Yes                              |
 | Material            | No                       | No                               |
 
