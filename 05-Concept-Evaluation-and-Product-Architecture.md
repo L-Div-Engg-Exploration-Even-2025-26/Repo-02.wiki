@@ -83,5 +83,10 @@ Functions of the system are grouped into clusters based on their operational rol
 
 ---
 
-### 5.6 Interaction Between Subsystems
+### 5.6 Subsystem Interaction Matrix
 
+| **Subsystem** | **Deploy Drone** | **Perform Surveillance** | **Detect Environment & Threats** |
+|--------------|------------------|--------------------------|----------------------------------|
+| **Deploy Drone Subsystem** | — | Yes | Yes |
+| **Perform Surveillance Subsystem** | Yes | — | Yes |
+| **Detect Environment & Threats Subsystem** | Yes | Yes | — |
