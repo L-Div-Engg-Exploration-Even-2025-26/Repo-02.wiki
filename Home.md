@@ -1,5 +1,5 @@
 <div align="center">
 
-# 🙏 Team Aero Rover Welcomes You 🙏
+# 🙏 Team 02 Welcomes You 🙏
 
 </div>
