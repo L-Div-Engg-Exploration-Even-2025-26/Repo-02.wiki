@@ -83,34 +83,32 @@ Functions of the system are grouped into clusters based on their operational rol
 
 ---
 
-### 5.6 Subsystem Interaction
+### 5.6 Interaction Details
 
-| **Subsystem** | **Deploy Drone** | **Perform Surveillance** | **Detect Environment & Threats** |
-|--------------|------------------|--------------------------|----------------------------------|
-| **Deploy Drone Subsystem** | — | Yes | Yes |
-| **Perform Surveillance Subsystem** | Yes | — | Yes |
-| **Detect Environment & Threats Subsystem** | Yes | Yes | — |
+#### Subsystem: Drone Deployment
 
+| **Interaction Type** | **Perform Surveillance** | **Detect Environment & Threats** |
+|---------------------|--------------------------|----------------------------------|
+| Spatial             | Yes                      | Yes                              |
+| Data                | Yes                      | Yes                              |
+| Material            | Yes                      | Yes                              |
 
-## Subsystem Interaction Matrix (Yes/No)
+---
 
-### Spatial Interaction
-| Subsystem | Drone Deployment | Surveillance System | Detection System |
-|-----------|------------------|---------------------|------------------|
-| Drone Deployment | — | Yes | Yes |
-| Surveillance System | Yes | — | Yes |
-| Detection System | Yes | Yes | — |
+#### Subsystem: Perform Surveillance
 
-### Data Interaction
-| Subsystem | Drone Deployment | Surveillance System | Detection System |
-|-----------|------------------|---------------------|------------------|
-| Drone Deployment | — | Yes | Yes |
-| Surveillance System | Yes | — | Yes |
-| Detection System | Yes | Yes | — |
+| **Interaction Type** | **Drone Deployment** | **Detect Environment & Threats** |
+|---------------------|---------------------|----------------------------------|
+| Spatial             | Yes                 | Yes                              |
+| Data                | Yes                 | Yes                              |
+| Material            | Yes                 | Yes                              |
 
-### Material Interaction
-| Subsystem | Drone Deployment | Surveillance System | Detection System |
-|-----------|------------------|---------------------|------------------|
-| Drone Deployment | — | Yes | Yes |
-| Surveillance System | Yes | — | Yes |
-| Detection System | Yes | Yes | — |
+---
+
+#### Subsystem: Detect Environment & Threats
+
+| **Interaction Type** | **Drone Deployment** | **Perform Surveillance** |
+|---------------------|---------------------|--------------------------|
+| Spatial             | Yes                 | Yes                      |
+| Data                | Yes                 | Yes                      |
+| Material            | Yes                 | Yes                      |
