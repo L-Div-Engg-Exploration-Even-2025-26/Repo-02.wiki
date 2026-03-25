@@ -40,7 +40,7 @@ To better understand the system requirements, the functions are viewed from two 
 
 ## 4.2 Function Tree
 
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/c7d36851-eef1-4b83-b808-1fb5941ac3d6" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/837b2a53-ee84-4390-8e6d-386703701228" />
 
 ---
 
