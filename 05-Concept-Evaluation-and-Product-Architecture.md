@@ -90,3 +90,28 @@ Functions of the system are grouped into clusters based on their operational rol
 | **Deploy Drone Subsystem** | — | Yes | Yes |
 | **Perform Surveillance Subsystem** | Yes | — | Yes |
 | **Detect Environment & Threats Subsystem** | Yes | Yes | — |
+
+
+## Subsystem 1: Drone Deployment System
+
+| Type | Subsystem 2 (Surveillance System) | Subsystem 3 (Detection System) |
+|------|----------------------------------|--------------------------------|
+| Spatial | Camera mounted on robot body near drone area | Sensors placed around docking & launch zone |
+| Data | Sends visual data for monitoring drone launch | Sends trigger signal for drone deployment |
+| Material | Camera frame integrated with robot chassis | Sensor mounts connected to robot structure |
+
+## Subsystem 2: Surveillance System
+
+| Type | Subsystem 1 (Drone Deployment) | Subsystem 3 (Detection System) |
+|------|--------------------------------|--------------------------------|
+| Spatial | Camera aligned with drone launch direction | Sensors positioned to assist camera coverage |
+| Data | Receives drone status and activation signal | Receives obstacle/threat data for monitoring |
+| Material | Camera module fixed on robot frame | Sensors integrated with surveillance unit |
+
+## Subsystem 3: Detection System
+
+| Type | Subsystem 1 (Drone Deployment) | Subsystem 2 (Surveillance System) |
+|------|--------------------------------|----------------------------------|
+| Spatial | Sensors placed near drone launch platform | Sensors positioned around camera field |
+| Data | Sends detection signals for drone triggering | Sends alerts and environmental data |
+| Material | Detection sensors connected to docking system | Sensors connected to control and camera system |
