@@ -85,13 +85,16 @@ Functions of the system are grouped into clusters based on their operational rol
 
 ### 5.6 Interaction Between Subsystems
 
-| Subsystem | Interaction / Role |
-|----------|------------------|
-| Power Subsystem | Supplies electrical energy to all components of the system. |
-| Processing Subsystem (ESP32 & Raspberry Pi) | Acts as the central controller, coordinating all subsystem operations. |
-| Sensing Subsystem | Collects environmental data and sends it to the processing unit. |
-| Mobility Subsystem | Receives commands from the controller to control rover movement. |
-| Communication Subsystem | Transmits data and video to the external monitoring system. |
-| Drone Subsystem | Deploys the drone when suspicious activity is detected. |
+<html>
+<body>
+<!--StartFragment--><h2 data-section-id="1358b2d" data-start="154" data-end="200"><span role="text">🔹 <strong data-start="160" data-end="200">Subsystem 1: Drone Deployment System</strong></span></h2>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+Type | Subsystem 2 (Surveillance System) | Subsystem 3 (Detection System)
+-- | -- | --
+Spatial | Camera mounted on robot body near drone area | Sensors placed around docking & launch zone
+Data | Sends visual data for monitoring drone launch | Sends trigger signal for drone deployment
+Material | Camera frame integrated with robot chassis | Sensor mounts connected to robot structure
 
-These interactions allow the system to perform **autonomous surveillance and aerial monitoring operations efficiently**.
+</div></div><!--EndFragment-->
+</body>
+</html>
