@@ -83,7 +83,7 @@ Functions of the system are grouped into clusters based on their operational rol
 
 ---
 
-### 5.6 Subsystem Interaction Matrix
+### 5.6 Subsystem Interaction
 
 | **Subsystem** | **Deploy Drone** | **Perform Surveillance** | **Detect Environment & Threats** |
 |--------------|------------------|--------------------------|----------------------------------|
