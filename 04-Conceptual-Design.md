@@ -40,7 +40,8 @@ To better understand the system requirements, the functions are viewed from two 
 
 ## 4.2 Function Tree
 
-![WhatsApp Image 2026-03-25 at 09 27 38](https://github.com/user-attachments/assets/7c71f3e9-1cf6-4337-8e81-c0d5c7c31da6)
+![WhatsApp Image 2026-03-25 at 11 08 46 (1)](https://github.com/user-attachments/assets/d2f67bd5-6a64-4d72-984d-0fcb6c1bacb4)
+
 ---
 
 ## 4.3 Morphological Chart
