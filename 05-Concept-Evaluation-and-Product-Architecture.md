@@ -54,7 +54,7 @@ This design integrates a **ground rover with an aerial drone deployment system**
 
 Product architecture defines how different components and subsystems of the robot are arranged and connected to perform the required functions.
 
-The **AeroRover system architecture** consists of several interacting subsystems including mobility, sensing, processing, communication, drone deployment, and power management.
+The **AeroRover system architecture** consists of several interacting subsystems including mobility, sensing, processing, communication, drone  deployment, and power management.
 
 ---
 
