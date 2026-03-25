@@ -73,18 +73,13 @@ Functions of the system are grouped into clusters based on their operational rol
 
 ---
 
-###  5.5 Subsystem List
+### 5.5 Subsystem List
 
-The AeroRover system is divided into the following subsystems.
-
-| Subsystem | Components |
-|----------|------------|
-| Mobility Subsystem | DC motors, wheels, motor driver |
-| Sensing Subsystem | Ultrasonic sensors, PIR sensors, camera module |
-| Processing Subsystem | ESP32 microcontroller, Raspberry Pi |
-| Communication Subsystem | WiFi module |
-| Drone Subsystem | Drone frame, flight controller, docking mechanism |
-| Power Subsystem | 12V SLA battery, voltage regulator |
+| **Subsystem** | **Components** |
+|--------------|----------------|
+| **Deploy Drone Subsystem** | Drone module (quadcopter), Launch platform, Locking & release mechanism, Docking station, Motor drivers, Control interface |
+| **Perform Surveillance Subsystem** | HD/NoIR camera, Image processing unit (Raspberry Pi/Jetson), Wireless communication module (Wi-Fi/Telemetry), Antenna, Data transmission system, Storage unit |
+| **Detect Environment & Threats Subsystem** | Ultrasonic/IR sensors, Motion detection sensor (PIR), Environmental sensors (temperature, gas), Obstacle detection module, Alert system (buzzer/LED), Control microcontroller |
 
 ---
 
