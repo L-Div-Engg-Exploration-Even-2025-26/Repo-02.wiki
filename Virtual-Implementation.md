@@ -33,3 +33,17 @@
 ---
 
 ## 6.2 3D Modeling
+
+---
+
+## 6.3 Circuit Diagram
+<p align="center">
+  <img width="1023" height="643" alt="Circuit Diagram" src="https://github.com/user-attachments/assets/d1a8fcb1-7995-46c1-b384-d8a12a9e0a3f" />
+</p>
+
+---
+
+## 6.4 Flowchart
+<p align="center">
+  <img width="1192" height="1250" alt="Flowchart" src="https://github.com/user-attachments/assets/5d862c8a-99ff-412c-96fe-7413f360d9a9" />
+</p>
