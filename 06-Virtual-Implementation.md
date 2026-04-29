@@ -79,6 +79,16 @@
   <img src="https://github.com/user-attachments/assets/107677a5-4c3b-411f-b232-802401d7d919" alt="Camera" width="1131" height="727">
 </p>
 
+### Electromagnet
+<p align="center">
+<img width="836" height="765" alt="WhatsApp Image 2026-04-29 at 09 46 35" src="https://github.com/user-attachments/assets/8a661736-db7e-4095-9566-9e36c851350f" />
+</p>
+
+### Rack & Pinion
+<p align="center">
+<img width="748" height="690" alt="WhatsApp Image 2026-04-29 at 10 37 45" src="https://github.com/user-attachments/assets/c275fc55-52e0-41eb-a7dd-136c2ce5da1c" />
+</p>
+
 ---
 
 ## 6.3 Circuit Diagram
