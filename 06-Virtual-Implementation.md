@@ -37,8 +37,7 @@
 ---
 
 ## 6.3 Circuit Diagram
-<p align="center">
-<img width="3000" height="3500" alt="c with drone" src="https://github.com/user-attachments/assets/4d6cafd5-3fa0-4ffd-a49a-c787b49b1e9b" />
+<img width="3000" height="3500" alt="c with drone" src="https://github.com/user-attachments/assets/0af59874-82b2-4512-8dcb-de6654133226" />
 
 
 ---
