@@ -41,7 +41,7 @@
 
 ### Ground Bot Body
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7080ffae-64d7-4b75-8813-55b58156e25b" alt="Ground Bot Body" width="1810" height="1060">
+  <img src="https://github.com/user-attachments/assets/7080ffae-64d7-4b75-8813-55b58156e25b" alt="Ground Bot Body" width="1810" height="860">
 </p>
 
 ### Base of the Bot
