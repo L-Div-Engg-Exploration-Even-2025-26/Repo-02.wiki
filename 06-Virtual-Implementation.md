@@ -49,3 +49,15 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5d862c8a-99ff-412c-96fe-7413f360d9a9" alt="Flowchart" width="1192" height="1250">
 </p>
+
+## 6.5 Bill Of Materials(BOM)
+ <html>
+<body>
+<!--StartFragment--><html><head></head><body>
+SL. No | Part Name | Specification | Quantity
+-- | -- | -- | --
+1 | Nuts & Bolts | Standard fastening hardware for structural assembly | 30 Nos
+
+</body></html><!--EndFragment-->
+</body>
+</html>
