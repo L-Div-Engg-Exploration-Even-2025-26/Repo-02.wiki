@@ -38,8 +38,8 @@
 
 ## 6.3 Circuit Diagram
 <p align="center">
-  <img width="1023" height="643" alt="Circuit Diagram" src="https://github.com/user-attachments/assets/d1a8fcb1-7995-46c1-b384-d8a12a9e0a3f" />
-</p>
+<img width="3000" height="3500" alt="c with drone" src="https://github.com/user-attachments/assets/4d6cafd5-3fa0-4ffd-a49a-c787b49b1e9b" />
+
 
 ---
 
