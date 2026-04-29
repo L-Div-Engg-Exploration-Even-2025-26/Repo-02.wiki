@@ -102,5 +102,4 @@
 ## 6.4 Flowchart
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5d862c8a-99ff-412c-96fe-7413f360d9a9" alt="Flowchart" width="1192" height="1250">
-</p>
+<img width="1192" height="1250" alt="Aero_Rover_Flowchart" src="https://github.com/user-attachments/assets/3ffe5c99-5b88-4ba5-b29b-f6ceed9e782f" /></p>
