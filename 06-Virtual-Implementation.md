@@ -34,6 +34,51 @@
 
 ## 6.2 3D Modeling
 
+### Clamp
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7a76c3ca-df2d-4f84-af60-ead15459defb" alt="Clamp" width="1057" height="761">
+</p>
+
+### Ground Bot Body
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7080ffae-64d7-4b75-8813-55b58156e25b" alt="Ground Bot Body" width="1810" height="1060">
+</p>
+
+### Base of the Bot
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4b865158-8042-41e9-abe5-31b516de6e18" alt="Base of the Bot" width="1131" height="855">
+</p>
+
+### Chassis
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1f2706af-09a8-46ac-8cc5-58d73356c881" alt="Chassis" width="1131" height="782">
+</p>
+
+### Upper Body of Bot
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0f79678c-48ee-4eff-aea1-d89ac2c00df7" alt="Upper Body of Bot" width="1040" height="925">
+</p>
+
+### PIR Sensor
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0358819a-69eb-47a9-8de4-249364ccf33e" alt="PIR Sensor" width="828" height="731">
+</p>
+
+### Ultrasonic Sensor
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/837f21f2-8650-4f69-a1e5-b2894c9eeff4" alt="Ultrasonic Sensor" width="1131" height="925">
+</p>
+
+### Wheel
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4e493051-cb4a-4d83-99d0-91328068bc46" alt="Wheel" width="1131" height="789">
+</p>
+
+### Camera
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/107677a5-4c3b-411f-b232-802401d7d919" alt="Camera" width="1131" height="727">
+</p>
+
 ---
 
 ## 6.3 Circuit Diagram
@@ -49,8 +94,3 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5d862c8a-99ff-412c-96fe-7413f360d9a9" alt="Flowchart" width="1192" height="1250">
 </p>
-
-## 6.5 Bill Of Materials(BOM)
-| SL. No | Part Name | Specification | Quantity |
-|--------|-----------|---------------|----------|
-| 1 | Nuts & Bolts | Standard fastening hardware for structural assembly | 30 Nos |
