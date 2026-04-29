@@ -41,7 +41,7 @@
 
 ### Ground Bot Body
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7080ffae-64d7-4b75-8813-55b58156e25b" alt="Ground Bot Body" width="1810" height="860">
+  <img src="https://github.com/user-attachments/assets/7080ffae-64d7-4b75-8813-55b58156e25b" alt="Ground Bot Body" width="1810" height="810">
 </p>
 
 ### Base of the Bot
@@ -89,12 +89,16 @@
 <img width="748" height="690" alt="WhatsApp Image 2026-04-29 at 10 37 45" src="https://github.com/user-attachments/assets/c275fc55-52e0-41eb-a7dd-136c2ce5da1c" />
 </p>
 
+### Assembly
+<p align="center">
+<img width="2560" height="810" alt="Assembly" src="https://github.com/user-attachments/assets/0ae7cefc-aa34-423b-9e35-ec14a98371de" /></p>
+
 ---
 
 ## 6.3 Circuit Diagram
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/05a85f4c-5afc-4186-a5bd-b2bd334b2ac3" alt="c with drone" width="2500" height="1300">
+  <img src="https://github.com/user-attachments/assets/05a85f4c-5afc-4186-a5bd-b2bd334b2ac3" alt="c with drone" width="2500" height="1100">
 </p>
 
 ---
