@@ -51,13 +51,6 @@
 </p>
 
 ## 6.5 Bill Of Materials(BOM)
- <html>
-<body>
-<!--StartFragment--><html><head></head><body>
-SL. No | Part Name | Specification | Quantity
--- | -- | -- | --
-1 | Nuts & Bolts | Standard fastening hardware for structural assembly | 30 Nos
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| SL. No | Part Name | Specification | Quantity |
+|--------|-----------|---------------|----------|
+| 1 | Nuts & Bolts | Standard fastening hardware for structural assembly | 30 Nos |
