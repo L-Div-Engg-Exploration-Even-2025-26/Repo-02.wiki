@@ -29,11 +29,11 @@
 ## Drone Development and Integration
 
 <p align="center">
-<img width="1600" height="1430" alt="006a69c0-9778-483f-aeb7-bc972e137b71" src="https://github.com/user-attachments/assets/5ffc009b-6e1a-40bb-b11f-eeee5ad43f7f" />
+<img width="600" height="430" alt="006a69c0-9778-483f-aeb7-bc972e137b71" src="https://github.com/user-attachments/assets/5ffc009b-6e1a-40bb-b11f-eeee5ad43f7f" />
 </p>
 
 <p align="center">
-<img width="720" height="1280" alt="WhatsApp Image 2026-06-08 at 00 24 16" src="https://github.com/user-attachments/assets/46198c1a-4f49-40da-a007-329eedc14a35" />
+<img width="420" height="980" alt="WhatsApp Image 2026-06-08 at 00 24 16" src="https://github.com/user-attachments/assets/46198c1a-4f49-40da-a007-329eedc14a35" />
 </p>
 
 
