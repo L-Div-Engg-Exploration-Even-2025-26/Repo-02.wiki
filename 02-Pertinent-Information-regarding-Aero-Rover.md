@@ -1,6 +1,6 @@
-# GATHERING PERTINENT INFORMATION
+# 2.0 GATHERING PERTINENT INFORMATION
 
-## 1. Information Sources Searched
+## 2.1 Information Sources Searched
 
 To understand the design and development of the **Army Autonomous Surveillance & Utility Bot**, multiple information sources were studied. These include:
 
@@ -15,11 +15,11 @@ These sources helped in understanding the **working principles, components, comm
 
 ---
 
-# EXISTING SOLUTIONS TO THE PROBLEM
+## 2.2 Existing Solutions to the Problem
 
 Several existing technologies address surveillance, reconnaissance, and utility-based robotic operations.
 
-## 1. Ground Surveillance Robots
+### 2.2.1 Ground Surveillance Robots
 
 Ground robots move on wheels or tracks and carry sensors and cameras to monitor an area.
 
@@ -30,7 +30,7 @@ They are commonly used for:
 - Border patrol
 - Disaster response operations
 
-## 2. Aerial Surveillance Drones
+### 2.2.2 Aerial Surveillance Drones
 
 Drones equipped with cameras and navigation sensors are widely used for:
 
@@ -39,7 +39,7 @@ Drones equipped with cameras and navigation sensors are widely used for:
 - Mapping
 - Inspection of inaccessible areas
 
-## 3. Hybrid Robot–Drone Systems
+### 2.2.3 Hybrid Robot–Drone Systems
 
 Some advanced systems combine ground robots and drones, allowing both platforms to work together to provide enhanced situational awareness and operational flexibility.
 
@@ -47,7 +47,7 @@ These systems inspired the development of the **Army Autonomous Surveillance & U
 
 ---
 
-# DIY PROJECTS AND WEB REFERENCES
+## 2.3 DIY Projects and Web References
 
 Several DIY and open-source robotics projects were studied. These include projects on:
 
@@ -61,7 +61,7 @@ These projects provided insights into mechanical design, communication systems, 
 
 ---
 
-# COMPONENT REFERENCES
+## 2.4 Component References
 
 | Sl.No | Component | Description | Reference |
 |--------|-----------|-------------|-----------|
@@ -74,7 +74,7 @@ These projects provided insights into mechanical design, communication systems, 
 
 ---
 
-# DIRECT SOLUTIONS RELATED TO THE NEED STATEMENT
+## 2.5 Direct Solutions Related to the Need Statement
 
 Direct solutions available in the market include:
 
@@ -96,7 +96,7 @@ The **Army Autonomous Surveillance & Utility Bot** aims to address this limitati
 
 ---
 
-# OBSERVATIONS FROM MARKET AND LOCAL ENVIRONMENT
+## 2.6 Observations from Market and Local Environment
 
 The following observations were made during information gathering:
 
@@ -108,11 +108,11 @@ The following observations were made during information gathering:
 
 ---
 
-# COST ESTIMATION FOR EXISTING SOLUTIONS
+## 2.7 Cost Estimation for Existing Solutions
 
 Existing commercial systems combining aerial and ground robotic capabilities are expensive due to specialized hardware and proprietary software.
 
-## Typical Cost Range
+### 2.7.1 Typical Cost Range
 
 | System | Cost Range |
 |---------|-----------|
@@ -124,7 +124,7 @@ The proposed **Army Autonomous Surveillance & Utility Bot prototype** aims to re
 
 ---
 
-# BASIC COMPONENTS OF ARMY AUTONOMOUS SURVEILLANCE & UTILITY BOT
+## 2.8 Basic Components of Army Autonomous Surveillance & Utility Bot
 
 The system is a hybrid robotic platform that integrates a ground rover with an aerial drone system.
 
