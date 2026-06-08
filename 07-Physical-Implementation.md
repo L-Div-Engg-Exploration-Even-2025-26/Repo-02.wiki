@@ -36,6 +36,33 @@
 <img width="500" height="980" alt="WhatsApp Image 2026-06-08 at 00 24 16" src="https://github.com/user-attachments/assets/46198c1a-4f49-40da-a007-329eedc14a35" />
 </p>
 
+## Bill of Materials
+
+<p align="center">
+<img width="631" height="1100" alt="WhatsApp Image 2026-06-08 at 11 08 18" src="https://github.com/user-attachments/assets/a1191f92-13de-4cdc-9c60-59e76fb260e4" />
+</p>
+
+| Sl. No. | Component | Specification | Quantity |
+|----------|------------|--------------|----------|
+| 1 | Aluminum Chassis | Custom Fabricated Frame | 1 |
+| 2 | DC Geared Motor | 12 V Geared Motor | 4 |
+| 3 | Rubber Wheel | Compatible with Geared Motor Shaft | 4 |
+| 4 | Motor Mount Bracket | Metal/Aluminum Motor Mount | 4 |
+| 5 | Servo Motor | SG90/MG90S Servo Motor | 1 |
+| 6 | Raspberry Pi Camera Module 3 NoIR | 12 MP Low-Light Camera | 1 |
+| 7 | ESP32 Development Board | Wi-Fi Enabled Microcontroller | 1 |
+| 8 | Motor Driver Module | L298N Motor Driver | 1 |
+| 9 | Li-ion Battery Pack | 12 V Rechargeable Battery | 1 |
+| 10 | Power Switch | SPST Toggle Switch | 1 |
+| 11 | Voltage Regulator | 5 V Output Module | 1 |
+| 12 | Jumper Wires | Male-Female and Male-Male | 1 Set |
+| 13 | PCB / Perf Board | Circuit Assembly Board | 1 |
+| 14 | Ultrasonic Sensor | HC-SR04 Obstacle Detection Sensor | 1 |
+| 15 | Camera Holder | PLA 3D Printed Mount | 1 |
+| 16 | Nuts and Bolts | M3/M4 Fasteners | 30 |
+| 17 | Cable Ties | Wire Management | 10 |
+| 18 | Electrical Insulation Tape | Wiring Protection | 1 Roll |
+
 
 
 
