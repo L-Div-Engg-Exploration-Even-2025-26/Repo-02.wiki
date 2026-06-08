@@ -101,4 +101,4 @@
 ## 6.4 Flowchart
 
 <p align="center">
-<img width="1192" height="1250" alt="Aero_Rover_Flowchart" src="https://github.com/user-attachments/assets/3ffe5c99-5b88-4ba5-b29b-f6ceed9e782f" /></p>
+<img width="1113" height="1150" alt="bot_operational_flowchart" src="https://github.com/user-attachments/assets/3067f476-2ba5-4cd4-a5eb-421561ac5cc8" />
