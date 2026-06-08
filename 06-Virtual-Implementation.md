@@ -84,11 +84,6 @@
 <img width="836" height="765" alt="WhatsApp Image 2026-04-29 at 09 46 35" src="https://github.com/user-attachments/assets/8a661736-db7e-4095-9566-9e36c851350f" />
 </p>
 
-### Rack & Pinion
-<p align="center">
-<img width="748" height="690" alt="WhatsApp Image 2026-04-29 at 10 37 45" src="https://github.com/user-attachments/assets/c275fc55-52e0-41eb-a7dd-136c2ce5da1c" />
-</p>
-
 ### Assembly
 <p align="center">
 <img width="2560" height="810" alt="Assembly" src="https://github.com/user-attachments/assets/0ae7cefc-aa34-423b-9e35-ec14a98371de" /></p>
