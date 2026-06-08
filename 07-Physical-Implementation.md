@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-<img width="420" height="980" alt="WhatsApp Image 2026-06-08 at 00 24 16" src="https://github.com/user-attachments/assets/46198c1a-4f49-40da-a007-329eedc14a35" />
+<img width="500" height="980" alt="WhatsApp Image 2026-06-08 at 00 24 16" src="https://github.com/user-attachments/assets/46198c1a-4f49-40da-a007-329eedc14a35" />
 </p>
 
 
