@@ -15,7 +15,7 @@ To better understand the system requirements, the functions are viewed from two 
 |--------|--------------|
 | 1 | Autonomous ground surveillance of the area |
 | 2 | Detection of suspicious activity or movement |
-| 3 | Aerial monitoring using a deployable drone |
+| 3 | Aerial attacks using a deployable drone |
 | 4 | Real-time transmission of surveillance information |
 | 5 | Reliable operation in outdoor and uneven environments |
 
@@ -32,7 +32,7 @@ To better understand the system requirements, the functions are viewed from two 
 | 5 | Sensor and camera data processing |
 | 6 | Wireless communication for sending and receiving information |
 | 7 | Drone deployment from the rover platform |
-| 8 | Aerial monitoring using the onboard drone |
+| 8 | Aerial attacking using the onboard drone |
 | 9 | Power supply and energy distribution for all components |
 | 10 | System control and coordination of hardware and software modules |
 
