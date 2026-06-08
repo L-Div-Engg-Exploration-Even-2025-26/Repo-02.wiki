@@ -46,7 +46,7 @@ The selected design is **Concept 5 – Hybrid AeroRover System**.
 
 ![5 0](https://github.com/user-attachments/assets/8935308f-444f-482f-ae77-666e87a504ce)
 
-This design integrates a **ground rover with an aerial drone deployment system**, enabling both ground and aerial surveillance. The system uses sensors for obstacle detection and motion detection while transmitting real-time surveillance data through wireless communication.
+This design integrates a **ground rover with an aerial drone deployment system**, enabling both ground surveillance and aerial attacking. The system uses sensors for obstacle detection and motion detection while transmitting real-time surveillance data through wireless communication.
 
 ---
 
@@ -68,7 +68,7 @@ Functions of the system are grouped into clusters based on their operational rol
 | Sensing System | Obstacle detection, motion detection, surveillance |
 | Processing System | Data processing and system control |
 | Communication System | Wireless data transmission |
-| Drone System | Drone docking and aerial monitoring |
+| Drone System | Drone docking and aerial attacking |
 | Power System | Battery power supply and voltage regulation |
 
 ---
