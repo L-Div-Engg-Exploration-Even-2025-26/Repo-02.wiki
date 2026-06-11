@@ -1,3 +1,5 @@
+[ED Worksheet](https://docs.google.com/spreadsheets/d/1iV53MUfzDUkbBmr2MroYgfllnnOjXaYl/edit?usp=sharing&ouid=116667346395918667487&rtpof=true&sd=true)
+
 # 0.1 Pertinent Information about Army Autonomous Surveillance & Utility Bot
 
 ## 0.1.1 Coordinate Systems & Movement Logic
