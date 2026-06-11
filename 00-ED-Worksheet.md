@@ -60,7 +60,7 @@ The system utilizes a **hybrid motion control architecture** designed to navigat
 
 ---
 
-# 0.3 New Operational Logic
+# 0.3 Operational Logic
 
 ## 0.3.1 Threat Response Protocol
 
